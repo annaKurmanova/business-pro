@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Pro — профессиональные бизнес-услуги и консалтинг</title>
+    <meta name="description"
+        content="Business Pro — корпоративные бизнес-услуги, консалтинг и стратегии роста. Консалтинг, аудит, стратегия развития, аналитика, обучение и сопровождение. Заказать консультацию.">
+    <meta name="keywords"
+        content="бизнес-услуги, консалтинг для бизнеса, корпоративный сайт, B2B услуги, бизнес-партнёр, аудит бизнеса, стратегия развития, обучение персонала">
+    <meta name="theme-color" content="#0A2540">
+    <meta property="og:title" content="Business Pro — профессиональные бизнес-услуги">
+    <meta property="og:description"
+        content="Консалтинг, аудит, стратегия развития, аналитика, обучение и сопровождение для роста вашей компании.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://businesspro.ru/">
+
+    <!-- Предотвращение мигания темы (должен быть до CSS) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('bp-theme');
+                if (!t) {
+                    t = window.matchMedia &&
+                        window.matchMedia('(prefers-color-scheme: dark)').matches
+                        ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Business Pro",
+    "url": "https://businesspro.ru/",
+    "email": "info@businesspro.ru",
+    "telephone": "+7-000-000-00-00",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Москва",
+      "streetAddress": "ул. Примерная, 1"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+        <a href="index.html" class="logo" aria-label="Business Pro — на главную">Business<span>Pro</span></a>
+
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false"
+                title="Тёмная тема">
+                <span class="icon-sun" aria-hidden="true">☀️</span>
+                <span class="icon-moon" aria-hidden="true">🌙</span>
+            </button>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+
+        <!-- ================= HERO-СЛАЙДЕР ================= -->
+        <section class="hero-slider" id="heroSlider" aria-roledescription="карусель" aria-label="Слайдер преимуществ">
+
+            <div class="hero-slider__track">
+
+                <!-- Слайд 1 -->
+                <div class="hero-slide is-active" role="group" aria-roledescription="слайд" aria-label="1 из 3">
+                    <div class="container hero-slide__inner">
+                        <h1>Профессиональные бизнес-услуги для роста вашей компании</h1>
+                        <p>Business Pro — консалтинг, аудит и стратегии развития для B2B-компаний. Помогаем бизнесу
+                            расти с 2010
+                            года.</p>
+                        <div class="hero-actions">
+                            <a href="#services" class="btn-primary">Наши услуги</a>
+                            <a href="#contact" class="btn-secondary">Связаться с нами</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Слайд 2 -->
+                <div class="hero-slide" role="group" aria-roledescription="слайд" aria-label="2 из 3">
+                    <div class="container hero-slide__inner">
+                        <h2 class="hero-slide__title">Аудит и аналитика для <br> прозрачных решений</h2>
+                        <p>Находим узкие места, скрытые потери и точки роста. Даём отчёт с конкретными рекомендациями и
+                            BI-дашборды.</p>
+                        <div class="hero-actions">
+                            <a href="#services" class="btn-primary">Узнать об аудите</a>
+                            <a href="#contact" class="btn-secondary">Получить консультацию</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Слайд 3 -->
+                <div class="hero-slide" role="group" aria-roledescription="слайд" aria-label="3 из 3">
+                    <div class="container hero-slide__inner">
+                        <h2 class="hero-slide__title">Стратегия развития и <br> сопровождение</h2>
+                        <p>Разрабатываем roadmap на 1–3 года, KPI и метрики — и сопровождаем на всех этапах реализации.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#services" class="btn-primary">Смотреть услуги</a>
+                            <a href="#contact" class="btn-secondary">Обсудить проект</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Стрелки -->
+            <button class="hero-slider__arrow hero-slider__arrow--prev" type="button" aria-label="Предыдущий слайд">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <button class="hero-slider__arrow hero-slider__arrow--next" type="button" aria-label="Следующий слайд">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+
+            <!-- Точки -->
+            <div class="hero-slider__dots" role="tablist" aria-label="Навигация по слайдам"></div>
+
+        </section>
+
+        <!-- ================= ПРЕИМУЩЕСТВА ================= -->
+        <section class="section">
+            <div class="container">
+                <h2>Почему выбирают Business Pro</h2>
+                <div class="grid">
+                    <article class="card">
+                        <div class="card-icon">📈</div>
+                        <h3>Опыт 15+ лет</h3>
+                        <p>Более 500 успешных проектов для бизнеса в разных отраслях.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Экспертиза</h3>
+                        <p>Сертифицированные консультанты и аналитики с реальным опытом.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">🤝</div>
+                        <h3>Поддержка</h3>
+                        <p>Сопровождаем клиентов на всех этапах сотрудничества.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ВСЕ УСЛУГИ ================= -->
+        <section class="section section-alt" id="services">
+            <div class="container">
+                <h2>Наши услуги</h2>
+                <p class="section-subtitle">Комплексные решения для роста и эффективности вашей компании.</p>
+
+                <div class="grid">
+
+                    <!-- Бизнес-консалтинг -->
+                    <a class="card service-card service-card--link" href="services.html#consulting">
+                        <div class="card-icon">💼</div>
+                        <h3>Бизнес-консалтинг</h3>
+                        <p>Комплексные консалтинговые решения для развития компании. Анализ рынка, конкурентов,
+                            внутренних процессов.</p>
+                        <div class="service-price">
+                            <span class="service-price__label">Стоимость</span>
+                            <span class="service-price__value">от 120 000 ₽</span>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Стратегическая диагностика</li>
+                            <li>Анализ рынка и конкурентов</li>
+                            <li>Оптимизация процессов</li>
+                        </ul>
+                        <span class="service-more">Подробнее →</span>
+                    </a>
+
+                    <!-- Аудит бизнеса -->
+                    <a class="card service-card service-card--link" href="services.html#audit">
+                        <div class="card-icon">🔍</div>
+                        <h3>Аудит бизнеса</h3>
+                        <p>Полная диагностика бизнес-процессов, выявление узких мест и точек роста, рекомендации по
+                            оптимизации.</p>
+                        <div class="service-price">
+                            <span class="service-price__label">Стоимость</span>
+                            <span class="service-price__value">от 90 000 ₽</span>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Финансовый аудит</li>
+                            <li>Аудит процессов</li>
+                            <li>Отчёт с рекомендациями</li>
+                        </ul>
+                        <span class="service-more">Подробнее →</span>
+                    </a>
+
+                    <!-- Стратегия развития -->
+                    <a class="card service-card service-card--link" href="services.html#strategy">
+                        <div class="card-icon">🚀</div>
+                        <h3>Стратегия развития</h3>
+                        <p>Разработка долгосрочной стратегии и пошагового roadmap для достижения целей компании.</p>
+                        <div class="service-price">
+                            <span class="service-price__label">Стоимость</span>
+                            <span class="service-price__value">от 150 000 ₽</span>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Постановка целей</li>
+                            <li>Roadmap на 1–3 года</li>
+                            <li>KPI и метрики</li>
+                        </ul>
+                        <span class="service-more">Подробнее →</span>
+                    </a>
+
+                    <!-- Аналитика и отчётность -->
+                    <a class="card service-card service-card--link" href="services.html#analytics">
+                        <div class="card-icon">📊</div>
+                        <h3>Аналитика и отчётность</h3>
+                        <p>Построение системы бизнес-аналитики, дашборды и регулярная отчётность для принятия решений.
+                        </p>
+                        <div class="service-price">
+                            <span class="service-price__label">Стоимость</span>
+                            <span class="service-price__value">от 80 000 ₽</span>
+                        </div>
+                        <ul class="feature-list">
+                            <li>BI-дашборды</li>
+                            <li>Автоматизация отчётности</li>
+                            <li>Обучение команды</li>
+                        </ul>
+                        <span class="service-more">Подробнее →</span>
+                    </a>
+
+                    <!-- Обучение и развитие -->
+                    <a class="card service-card service-card--link" href="services.html#training">
+                        <div class="card-icon">🎓</div>
+                        <h3>Обучение и развитие</h3>
+                        <p>Корпоративные тренинги и программы развития для сотрудников и руководителей.</p>
+                        <div class="service-price">
+                            <span class="service-price__label">Стоимость</span>
+                            <span class="service-price__value">от 60 000 ₽</span>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Тренинги для команд</li>
+                            <li>Развитие лидеров</li>
+                            <li>Индивидуальные программы</li>
+                        </ul>
+                        <span class="service-more">Подробнее →</span>
+                    </a>
+
+                    <!-- Сопровождение -->
+                    <a class="card service-card service-card--link" href="services.html#support">
+                        <div class="card-icon">🤝</div>
+                        <h3>Сопровождение</h3>
+                        <p>Долгосрочное сопровождение клиентов на всех этапах реализации стратегии.</p>
+                        <div class="service-price">
+                            <span class="service-price__label">Стоимость</span>
+                            <span class="service-price__value">от 70 000 ₽ / мес</span>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Регулярные консультации</li>
+                            <li>Поддержка изменений</li>
+                            <li>Контроль результатов</li>
+                        </ul>
+                        <span class="service-more">Подробнее →</span>
+                    </a>
+
+                </div>
+
+                <div class="section-cta">
+                    <a href="services.html" class="btn-outline">Подробнее об услугах</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= БЛОГ ПРЕВЬЮ ================= -->
+        <section class="section">
+            <div class="container">
+                <h2>Последние статьи блога</h2>
+                <div class="grid">
+                    <article class="card post-card">
+                        <time datetime="2026-01-15" class="post-date">15 января 2026</time>
+                        <span class="post-tag">Стратегия</span>
+                        <h3><a href="post.html">Как выстроить стратегию роста B2B-компании</a></h3>
+                        <p>Разбираем ключевые этапы стратегического планирования для бизнеса.</p>
+                        <a href="post.html" class="link-more">Читать далее →</a>
+                    </article>
+
+                    <article class="card post-card">
+                        <time datetime="2026-01-08" class="post-date">8 января 2026</time>
+                        <span class="post-tag">Аудит</span>
+                        <h3><a href="post.html">Аудит бизнес-процессов: с чего начать</a></h3>
+                        <p>Пошаговый подход к диагностике и оптимизации процессов.</p>
+                        <a href="post.html" class="link-more">Читать далее →</a>
+                    </article>
+
+                    <article class="card post-card">
+                        <time datetime="2025-12-20" class="post-date">20 декабря 2025</time>
+                        <span class="post-tag">Тренды</span>
+                        <h3><a href="post.html">Тренды корпоративного консалтинга 2026</a></h3>
+                        <p>Что меняется на рынке бизнес-услуг в новом году.</p>
+                        <a href="post.html" class="link-more">Читать далее →</a>
+                    </article>
+                </div>
+                <div class="section-cta">
+                    <a href="blog.html" class="btn-outline">Все статьи</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CTA ================= -->
+        <section class="cta-banner">
+            <div class="container">
+                <h2>Готовы обсудить проект?</h2>
+                <p>Оставьте заявку — мы свяжемся с вами в течение рабочего дня.</p>
+                <a href="#contact" class="btn-primary">Написать нам</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Business Pro</h3>
+                <p>Профессиональные бизнес-услуги и консалтинг для роста вашей компании.</p>
+            </div>
+
+            <nav class="footer-col" aria-label="Навигация в футере">
+                <h3>Разделы</h3>
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <address>
+                    <a href="tel:+70000000000">+7 (000) 000-00-00</a><br>
+                    <a href="mailto:info@businesspro.ru">info@businesspro.ru</a><br>
+                    г. Москва, ул. Примерная, 1
+                </address>
+            </div>
+
+            <div class="footer-col footer-form-col">
+                <h3>Напишите нам</h3>
+                <form id="contactForm" action="/send" method="post" novalidate>
+                    <label for="name">Имя *</label>
+                    <input type="text" id="name" name="name" required placeholder="Ваше имя" autocomplete="name">
+
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="you@company.ru"
+                        autocomplete="email">
+
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+
+                    <label for="message">Сообщение *</label>
+                    <textarea id="message" name="message" rows="4" required
+                        placeholder="Опишите вашу задачу..."></textarea>
+
+                    <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off"
+                        aria-hidden="true">
+
+                    <label class="checkbox">
+                        <input type="checkbox" name="consent" required>
+                        <span>Согласен на обработку персональных данных</span>
+                    </label>
+
+                    <button type="submit" class="btn-primary">Отправить заявку</button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Business Pro. Все права защищены.</p>
+        </div>
+    </footer>
+    <!-- Кнопка «Наверх» -->
+    <button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Прокрутить наверх" title="Наверх">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

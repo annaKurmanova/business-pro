@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /send
+Disallow: /admin
+
+Sitemap: https://businesspro.ru/sitemap.xml

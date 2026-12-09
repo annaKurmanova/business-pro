@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты Business Pro — связаться с компанией, заказать консультацию</title>
+    <meta name="description"
+        content="Свяжитесь с Business Pro: телефон, email, адрес офиса в Москве. Заказать консультацию и оставить заявку онлайн.">
+    <meta name="keywords" content="контакты Business Pro, связаться с компанией, заказать консультацию">
+    <link rel="canonical" href="https://businesspro.ru/contacts.html">
+    <!-- Предотвращение мигания темы (должен быть до CSS) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('bp-theme');
+                if (!t) {
+                    t = window.matchMedia &&
+                        window.matchMedia('(prefers-color-scheme: dark)').matches
+                        ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo" aria-label="Business Pro — на главную">Business<span>Pro</span></a>
+
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false"
+                title="Тёмная тема">
+                <span class="icon-sun" aria-hidden="true">☀️</span>
+                <span class="icon-moon" aria-hidden="true">🌙</span>
+            </button>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="index.html">Главная</a> / <span>Контакты</span>
+                </nav>
+                <h1>Связаться с Business Pro</h1>
+                <p>Мы всегда на связи — выберите удобный способ.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contacts-grid">
+                    <div class="contact-info-card">
+                        <h2>Наши контакты</h2>
+                        <address>
+                            <p><strong>Телефон:</strong> <a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+                            <p><strong>Email:</strong> <a href="mailto:info@businesspro.ru">info@businesspro.ru</a></p>
+                            <p><strong>Адрес:</strong> г. Москва, ул. Примерная, 1, офис 100</p>
+                            <p><strong>Часы работы:</strong> Пн–Пт, 9:00–18:00</p>
+                        </address>
+                        <h3>Реквизиты</h3>
+                        <p>ООО «Бизнес Про»<br>ИНН 0000000000<br>КПП 000000000<br>ОГРН 0000000000000</p>
+                        <a href="#contact" class="btn-primary">Написать нам</a>
+                    </div>
+
+                    <div class="contact-map-card">
+                        <h2>Как нас найти</h2>
+                        <div class="map-placeholder" aria-label="Карта офиса Business Pro">
+                            <span>🗺️ Карта офиса</span>
+                            <p>г. Москва, ул. Примерная, 1</p>
+                        </div>
+                        <p>Мы находимся в центре Москвы, в 5 минутах от метро. Парковка для клиентов — бесплатно.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Business Pro</h3>
+                <p>Профессиональные бизнес-услуги и консалтинг для роста вашей компании.</p>
+            </div>
+            <nav class="footer-col" aria-label="Навигация в футере">
+                <h3>Разделы</h3>
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <address>
+                    <a href="tel:+70000000000">+7 (000) 000-00-00</a><br>
+                    <a href="mailto:info@businesspro.ru">info@businesspro.ru</a><br>
+                    г. Москва, ул. Примерная, 1
+                </address>
+            </div>
+            <div class="footer-col footer-form-col">
+                <h3>Напишите нам</h3>
+                <form id="contactForm" action="/send" method="post" novalidate>
+                    <label for="name">Имя *</label>
+                    <input type="text" id="name" name="name" required placeholder="Ваше имя" autocomplete="name">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="you@company.ru"
+                        autocomplete="email">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+                    <label for="message">Сообщение *</label>
+                    <textarea id="message" name="message" rows="4" required
+                        placeholder="Опишите вашу задачу..."></textarea>
+                    <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off"
+                        aria-hidden="true">
+                    <label class="checkbox">
+                        <input type="checkbox" name="consent" required>
+                        <span>Согласен на обработку персональных данных</span>
+                    </label>
+                    <button type="submit" class="btn-primary">Отправить заявку</button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Business Pro. Все права защищены.</p>
+        </div>
+    </footer>
+    <!-- Кнопка «Наверх» -->
+    <button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Прокрутить наверх" title="Наверх">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

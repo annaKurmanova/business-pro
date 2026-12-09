@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании Business Pro — бизнес-партнёр для роста</title>
+    <meta name="description"
+        content="Business Pro — команда экспертов в области консалтинга. 15+ лет опыта, 500+ проектов, индивидуальный подход к каждому клиенту.">
+    <meta name="keywords" content="о компании Business Pro, бизнес-партнёр, консалтинговая компания">
+    <link rel="canonical" href="https://businesspro.ru/about.html">
+    <!-- Предотвращение мигания темы (должен быть до CSS) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('bp-theme');
+                if (!t) {
+                    t = window.matchMedia &&
+                        window.matchMedia('(prefers-color-scheme: dark)').matches
+                        ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo" aria-label="Business Pro — на главную">Business<span>Pro</span></a>
+
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false"
+                title="Тёмная тема">
+                <span class="icon-sun" aria-hidden="true">☀️</span>
+                <span class="icon-moon" aria-hidden="true">🌙</span>
+            </button>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="index.html">Главная</a> / <span>О компании</span>
+                </nav>
+                <h1>О компании Business Pro</h1>
+                <p>Мы — команда экспертов, которая помогает бизнесу расти и достигать целей.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container content-narrow">
+                <h2>Наша миссия</h2>
+                <p>Business Pro — консалтинговая компания, специализирующаяся на комплексных решениях для бизнеса. С
+                    2010 года мы помогаем компаниям оптимизировать процессы, выстраивать стратегии и повышать
+                    прибыльность.</p>
+                <p>Наш подход основан на глубокой аналитике, отраслевой экспертизе и индивидуальном внимании к каждому
+                    клиенту.</p>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <h2>Наши цифры</h2>
+                <div class="stats-grid">
+                    <div class="stat-card"><span class="stat-num">15+</span><span class="stat-label">лет на рынке</span>
+                    </div>
+                    <div class="stat-card"><span class="stat-num">500+</span><span class="stat-label">успешных
+                            проектов</span></div>
+                    <div class="stat-card"><span class="stat-num">120+</span><span class="stat-label">клиентов</span>
+                    </div>
+                    <div class="stat-card"><span class="stat-num">98%</span><span class="stat-label">довольных
+                            клиентов</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Наша команда</h2>
+                <div class="grid">
+                    <article class="card team-card">
+                        <div class="avatar">👤</div>
+                        <h3>Анна Иванова</h3>
+                        <p class="role">Генеральный директор</p>
+                        <p>15 лет опыта в стратегическом консалтинге.</p>
+                    </article>
+                    <article class="card team-card">
+                        <div class="avatar">👤</div>
+                        <h3>Дмитрий Петров</h3>
+                        <p class="role">Директор по аналитике</p>
+                        <p>Эксперт в области бизнес-аудита и оптимизации.</p>
+                    </article>
+                    <article class="card team-card">
+                        <div class="avatar">👤</div>
+                        <h3>Елена Смирнова</h3>
+                        <p class="role">Руководитель проектов</p>
+                        <p>Специалист по управлению изменениями и roadmap.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Business Pro</h3>
+                <p>Профессиональные бизнес-услуги и консалтинг для роста вашей компании.</p>
+            </div>
+            <nav class="footer-col" aria-label="Навигация в футере">
+                <h3>Разделы</h3>
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <address>
+                    <a href="tel:+70000000000">+7 (000) 000-00-00</a><br>
+                    <a href="mailto:info@businesspro.ru">info@businesspro.ru</a><br>
+                    г. Москва, ул. Примерная, 1
+                </address>
+            </div>
+            <div class="footer-col footer-form-col">
+                <h3>Напишите нам</h3>
+                <form id="contactForm" action="/send" method="post" novalidate>
+                    <label for="name">Имя *</label>
+                    <input type="text" id="name" name="name" required placeholder="Ваше имя" autocomplete="name">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="you@company.ru"
+                        autocomplete="email">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+                    <label for="message">Сообщение *</label>
+                    <textarea id="message" name="message" rows="4" required
+                        placeholder="Опишите вашу задачу..."></textarea>
+                    <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off"
+                        aria-hidden="true">
+                    <label class="checkbox">
+                        <input type="checkbox" name="consent" required>
+                        <span>Согласен на обработку персональных данных</span>
+                    </label>
+                    <button type="submit" class="btn-primary">Отправить заявку</button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Business Pro. Все права защищены.</p>
+        </div>
+    </footer>
+    <!-- Кнопка «Наверх» -->
+    <button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Прокрутить наверх" title="Наверх">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
